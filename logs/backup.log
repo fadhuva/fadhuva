@@ -1,0 +1,12 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=_dd43f277561c9c35 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _dd43f277561c9c35 | /usr/bin/gzip >> ./[site-name]/private/backups/20250926_120002-[site-name]-database.sql.gz
+
+Backup Summary for [site-name] at 2025-09-26 12:00:03.883767
+Config  : ./[site-name]/private/backups/20250926_120002-[site-name]-site_config_backup.json 94.0B
+Database: ./[site-name]/private/backups/20250926_120002-[site-name]-database.sql.gz         778.8KiB
+Backup for Site [site-name] has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_7a958c9df8dd877f --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _7a958c9df8dd877f | /usr/bin/gzip >> ./demo.com/private/backups/20250926_120003-demo_com-database.sql.gz
+
+Backup Summary for demo.com at 2025-09-26 12:00:05.052386
+Config  : ./demo.com/private/backups/20250926_120003-demo_com-site_config_backup.json 94.0B
+Database: ./demo.com/private/backups/20250926_120003-demo_com-database.sql.gz         840.6KiB
+Backup for Site demo.com has been successfully completed
